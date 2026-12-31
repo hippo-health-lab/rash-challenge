@@ -1,0 +1,5 @@
+numpy>=1.26
+# Only for measuring FLOPs (organizers):
+# torch>=2.4
+# Only for running the tests:
+# pytest

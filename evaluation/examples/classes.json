@@ -1,0 +1,15 @@
+{
+ "h1": [
+  "group one",
+  "group two",
+  "group three"
+ ],
+ "h2": [
+  "condition a",
+  "condition b",
+  "condition c",
+  "condition d",
+  "condition e",
+  "condition f"
+ ]
+}
